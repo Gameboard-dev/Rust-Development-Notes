@@ -1,0 +1,19 @@
+# Website configuration for Quartz (https://quartz.jzhao.xyz/configuration).
+# Only the settings that differ from Quartz's defaults are listed here.
+extends: default
+configuration:
+  pageTitle: Rust Development
+  locale: en-GB
+  baseUrl: gameboard-dev.github.io/Rust-Development-Notes
+  # This list replaces Quartz's default list, so it repeats the defaults.
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .github
+    - README.md
+    - quartz.config.yaml
+plugins:
+  # The CNAME file is only for custom domains; this site uses its github.io address.
+  - source: "@quartz-community/cname"
+    enabled: false

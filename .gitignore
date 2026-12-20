@@ -1,0 +1,11 @@
+# Per-user Obsidian window layout, which changes on every session
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian's deleted-files folder
+.trash/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
